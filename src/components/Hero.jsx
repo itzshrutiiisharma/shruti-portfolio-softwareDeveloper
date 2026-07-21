@@ -115,7 +115,7 @@ export default function Hero() {
                 WebkitTextFillColor:"transparent",
                 backgroundSize:"250% auto",
                 animation:"shimmer 6s linear infinite",
-              }}>Shruti</div>
+              }}>Developer, Coder &</div>
 
               {/* SHARMA — gold gradient animated */}
               <div style={{
@@ -130,7 +130,7 @@ export default function Hero() {
                 backgroundSize:"250% auto",
                 animation:"shimmer 4s linear infinite reverse",
                 marginBottom:20,
-              }}>Sharma</div>
+              }}>Lifelong learner</div>
             </div>
 
             {/* Typewriter */}
