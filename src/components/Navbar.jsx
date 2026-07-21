@@ -86,7 +86,7 @@ export default function Navbar() {
 
           {/* LEFT — logo in Cormorant Garamond italic */}
           <button onClick={() => go("Home")} style={{background:"none",border:"none",cursor:"pointer",flexShrink:0,marginRight:20}}>
-            <span style={{fontFamily:"var(--font-display)",fontStyle:"italic",fontWeight:600,fontSize:"1.35rem",color:"var(--white)",letterSpacing:"0.02em",whiteSpace:"nowrap"}}>
+            <span style={{fontFamily:"var(--font-display)",fontStyle:"italic",fontWeight:900,fontSize:"2.0rem",color:"var(--white)",letterSpacing:"0.03em",whiteSpace:"nowrap"}}>
               Shruti <span style={{color:"var(--accent)"}}>Sharma</span>
             </span>
           </button>
@@ -98,7 +98,7 @@ export default function Navbar() {
                 <button onClick={() => go(item)} style={{
                   background:"none",border:"none",cursor:"pointer",
                   fontFamily:"'Outfit', sans-serif",
-                  fontSize:"0.82rem",
+                  fontSize:"1rem",
                   fontWeight: active===item ? 500 : 400,
                   letterSpacing:"0.04em",
                   padding:"8px 16px",
@@ -124,7 +124,7 @@ export default function Navbar() {
             <button onClick={() => setSummaryOpen(true)} style={{background:"linear-gradient(135deg,var(--accent2),#9b8ff9)",color:"var(--white)",border:"none",padding:"7px 16px",borderRadius:4,fontFamily:"var(--font-mono)",fontSize:"0.65rem",letterSpacing:"0.1em",cursor:"pointer",transition:"all 0.2s",whiteSpace:"nowrap",display:"flex",alignItems:"center",gap:6}}
             onMouseEnter={e=>{e.currentTarget.style.transform="translateY(-1px)";e.currentTarget.style.boxShadow="0 6px 20px rgba(124,106,247,0.4)"}}
             onMouseLeave={e=>{e.currentTarget.style.transform="none";e.currentTarget.style.boxShadow="none"}}
-            >⚡ Summary</button>
+            >Get the SUMMARY</button>
           </div>
 
           {/* Hamburger */}
@@ -145,7 +145,7 @@ export default function Navbar() {
             ))}
             <div style={{display:"flex",gap:12,marginTop:32,flexWrap:"wrap"}}>
               <a href={links.resume} style={{fontFamily:"var(--font-mono)",fontSize:"0.7rem",color:"var(--accent)",border:"1px solid var(--accent)",padding:"8px 20px",borderRadius:4}}>Resume ↗</a>
-              <button onClick={() => { setSummaryOpen(true); setOpen(false); }} style={{fontFamily:"var(--font-mono)",fontSize:"0.7rem",color:"var(--white)",background:"var(--accent2)",border:"none",padding:"8px 20px",borderRadius:4,cursor:"pointer"}}>⚡ Summary</button>
+              <button onClick={() => { setSummaryOpen(true); setOpen(false); }} style={{fontFamily:"var(--font-mono)",fontSize:"0.7rem",color:"var(--white)",background:"var(--accent2)",border:"none",padding:"8px 20px",borderRadius:4,cursor:"pointer"}}>Get the Summary</button>
             </div>
           </div>
         )}

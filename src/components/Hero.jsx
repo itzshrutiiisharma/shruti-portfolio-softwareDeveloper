@@ -2,6 +2,7 @@ import { useEffect, useState, useRef } from "react";
 import { personal, links, stats } from "../data/index.js";
 import SidePanel from "./SidePanel.jsx";
 
+
 const WORDS = personal.tagline;
 
 /* ── Real Brand SVG Icons ── */
@@ -79,7 +80,7 @@ export default function Hero() {
         {/* ── Photo background ── */}
         <div style={{
           position: "absolute", inset: 0, zIndex: 0,
-          backgroundImage: "url('/hero-photo.jpg')",
+          backgroundImage: "url('/images/hero-photo.jpg')",
           backgroundSize: "cover",
           backgroundPosition: "center top",
           backgroundRepeat: "no-repeat",

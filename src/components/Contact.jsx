@@ -110,9 +110,9 @@ export default function Contact() {
       {/* Footer */}
       <div style={{borderTop:"1px solid var(--gray-800)",padding:"24px 0",background:"rgba(6,6,14,0.9)",backdropFilter:"blur(12px)"}}>
         <div className="container" style={{display:"flex",alignItems:"center",justifyContent:"space-between",flexWrap:"wrap",gap:12}}>
-          <span style={{fontFamily:"var(--font-display)",fontStyle:"italic",fontSize:"1.15rem",fontWeight:600}}>Shruti<span style={{color:"var(--accent)"}}>.</span></span>
-          <span style={{fontFamily:"var(--font-mono)",fontSize:"0.62rem",color:"var(--gray-500)"}}>© 2025 Shruti Sharma · Built with React + Vite</span>
-          <span style={{fontFamily:"var(--font-mono)",fontSize:"0.62rem",color:"var(--gray-500)"}}>Made with <span style={{color:"var(--accent)"}}>♥</span> & ☕</span>
+          <span style={{fontFamily:"var(--font-display)",fontStyle:"italic",fontSize:"1.15rem",fontWeight:600}}>Shruti Sharma<span style={{color:"var(--accent)"}}>.</span></span>
+          <span style={{fontFamily:"var(--font-mono)",fontSize:"0.62rem",color:"var(--gray-500)"}}>© 2026 Shruti Sharma. </span>
+          <span style={{fontFamily:"var(--font-mono)",fontSize:"0.62rem",color:"var(--gray-500)"}}>Made with <span style={{color:"var(--accent)"}}>Shruti</span> Sharma</span>
         </div>
       </div>
       <style>{`@media(max-width:900px){.contact-grid{grid-template-columns:1fr !important;gap:48px !important}}`}</style>
