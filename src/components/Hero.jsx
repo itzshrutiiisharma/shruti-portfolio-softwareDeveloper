@@ -47,6 +47,16 @@ export default function Hero() {
 
   useEffect(() => { const t = setTimeout(() => setLoaded(true), 100); return () => clearTimeout(t); }, []);
 
+  /* Load a bold handwritten Google Font for the headline (once) */
+  useEffect(() => {
+    if (document.getElementById("handwritten-font-link")) return;
+    const link = document.createElement("link");
+    link.id = "handwritten-font-link";
+    link.rel = "stylesheet";
+    link.href = "https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Permanent+Marker&display=swap";
+    document.head.appendChild(link);
+  }, []);
+
   /* Typewriter */
   useEffect(() => {
     const current = WORDS[wordIdx];
@@ -98,18 +108,18 @@ export default function Hero() {
         <div style={{position:"absolute",bottom:"10%",left:"15%",width:"25vw",height:"25vw",maxWidth:360,borderRadius:"50%",background:"radial-gradient(circle,rgba(124,106,247,0.07) 0%,transparent 65%)",animation:"orb3 20s ease-in-out infinite",pointerEvents:"none",zIndex:2}}/>
 
         {/* ── LEFT-ALIGNED Content ── */}
-        <div className="container" style={{flex:1,display:"flex",alignItems:"center",position:"relative",zIndex:3,paddingTop:80}}>
+        <div className="container" style={{flex:1,display:"flex",alignItems:"center",position:"relative",zIndex:3,paddingTop:80,paddingLeft:"clamp(20px,4vw,40px)"}}>
           {/* constrain to left half so photo shows right */}
           <div style={{width:"100%",maxWidth:620}}>
 
             {/* SHRUTI — white, animated gradient */}
             <div style={{...anim(0.12), marginBottom:0, lineHeight:1}}>
               <div style={{
-                fontFamily:"var(--font-hero)",
-                fontSize:"clamp(5.5rem,15vw,12.5rem)",
-                lineHeight:0.88,
-                letterSpacing:"0.02em",
-                textTransform:"uppercase",
+                fontFamily:"'Permanent Marker', cursive",
+                fontSize:"clamp(2.6rem,6.5vw,5.2rem)",
+                lineHeight:1.05,
+                letterSpacing:"0.01em",
+                textTransform:"none",
                 background:"linear-gradient(135deg,#f0ece4 0%,#c8a96e 40%,#f0ece4 60%,#c8a96e 100%)",
                 WebkitBackgroundClip:"text",
                 WebkitTextFillColor:"transparent",
@@ -119,11 +129,11 @@ export default function Hero() {
 
               {/* SHARMA — gold gradient animated */}
               <div style={{
-                fontFamily:"var(--font-hero)",
-                fontSize:"clamp(4.5rem,12vw,10rem)",
-                lineHeight:0.88,
-                letterSpacing:"0.02em",
-                textTransform:"uppercase",
+                fontFamily:"'Permanent Marker', cursive",
+                fontSize:"clamp(2.2rem,5.2vw,4.2rem)",
+                lineHeight:1.05,
+                letterSpacing:"0.01em",
+                textTransform:"none",
                 background:"linear-gradient(135deg,var(--accent) 0%,#e8c87a 35%,#d4a040 55%,var(--accent2) 80%,var(--accent) 100%)",
                 WebkitBackgroundClip:"text",
                 WebkitTextFillColor:"transparent",
