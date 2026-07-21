@@ -47,13 +47,13 @@ export default function Hero() {
 
   useEffect(() => { const t = setTimeout(() => setLoaded(true), 100); return () => clearTimeout(t); }, []);
 
-  /* Load a bold handwritten Google Font for the headline (once) */
+  /* Load a bold, unique — but still clean & legible — display Google Font for the headline (once) */
   useEffect(() => {
-    if (document.getElementById("handwritten-font-link")) return;
+    if (document.getElementById("hero-headline-font-link")) return;
     const link = document.createElement("link");
-    link.id = "handwritten-font-link";
+    link.id = "hero-headline-font-link";
     link.rel = "stylesheet";
-    link.href = "https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Permanent+Marker&display=swap";
+    link.href = "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap";
     document.head.appendChild(link);
   }, []);
 
@@ -108,17 +108,29 @@ export default function Hero() {
         <div style={{position:"absolute",bottom:"10%",left:"15%",width:"25vw",height:"25vw",maxWidth:360,borderRadius:"50%",background:"radial-gradient(circle,rgba(124,106,247,0.07) 0%,transparent 65%)",animation:"orb3 20s ease-in-out infinite",pointerEvents:"none",zIndex:2}}/>
 
         {/* ── LEFT-ALIGNED Content ── */}
-        <div className="container" style={{flex:1,display:"flex",alignItems:"center",position:"relative",zIndex:3,paddingTop:80,paddingLeft:"clamp(20px,4vw,40px)"}}>
+        {/* NOTE: intentionally not using the global .container class here — it applies a
+            max-width + auto side-margins which was pushing this content ~450px away from
+            the left edge. We take full width and control our own small left inset instead. */}
+        <div style={{
+          flex:1, width:"100%", maxWidth:"none", margin:0,
+          display:"flex", alignItems:"center",
+          position:"relative", zIndex:3,
+          paddingTop:80,
+          paddingLeft:"clamp(24px,5vw,64px)",
+          paddingRight:"clamp(24px,5vw,64px)",
+          boxSizing:"border-box",
+        }}>
           {/* constrain to left half so photo shows right */}
           <div style={{width:"100%",maxWidth:620}}>
 
             {/* SHRUTI — white, animated gradient */}
             <div style={{...anim(0.12), marginBottom:0, lineHeight:1}}>
               <div style={{
-                fontFamily:"'Permanent Marker', cursive",
-                fontSize:"clamp(2.6rem,6.5vw,5.2rem)",
-                lineHeight:1.05,
-                letterSpacing:"0.01em",
+                fontFamily:"'Space Grotesk', var(--font-hero), sans-serif",
+                fontWeight:700,
+                fontSize:"clamp(2.4rem,5.6vw,4.4rem)",
+                lineHeight:1.08,
+                letterSpacing:"-0.01em",
                 textTransform:"none",
                 background:"linear-gradient(135deg,#f0ece4 0%,#c8a96e 40%,#f0ece4 60%,#c8a96e 100%)",
                 WebkitBackgroundClip:"text",
@@ -129,10 +141,11 @@ export default function Hero() {
 
               {/* SHARMA — gold gradient animated */}
               <div style={{
-                fontFamily:"'Permanent Marker', cursive",
-                fontSize:"clamp(2.2rem,5.2vw,4.2rem)",
-                lineHeight:1.05,
-                letterSpacing:"0.01em",
+                fontFamily:"'Space Grotesk', var(--font-hero), sans-serif",
+                fontWeight:700,
+                fontSize:"clamp(2rem,4.6vw,3.6rem)",
+                lineHeight:1.08,
+                letterSpacing:"-0.01em",
                 textTransform:"none",
                 background:"linear-gradient(135deg,var(--accent) 0%,#e8c87a 35%,#d4a040 55%,var(--accent2) 80%,var(--accent) 100%)",
                 WebkitBackgroundClip:"text",
